@@ -27,9 +27,10 @@ export const publicationApproved = true
 export const services = [
   {
     slug: 'saas-development',
-    title: 'SaaS Product Development',
+    title: 'SaaS Development Services',
     group: 'Build',
-    summary: 'Turn a business problem into a product people can actually use.',
+    summary:
+      'SaaS development services that turn a business problem into a product people can actually use.',
     problem:
       'An idea needs a clear first version before it needs more features. The useful question is what people need to do—and what would make that easier.',
     intro:
@@ -46,9 +47,10 @@ export const services = [
   },
   {
     slug: 'ai-automation',
-    title: 'AI Automation & Workflows',
+    title: 'AI Automation Consultant',
     group: 'Build',
-    summary: 'Make repeatable processes easier for the people doing the work.',
+    summary:
+      'An AI automation consultant who makes repeatable processes easier for the people doing the work.',
     problem:
       'When the same tasks and handoffs keep taking time, another tool can add more work. Start by understanding the process, including the decisions a person still needs to make.',
     intro:
@@ -122,9 +124,10 @@ export const services = [
   },
   {
     slug: 'link-building',
-    title: 'Link Building & Off-Page SEO',
+    title: 'SEO Link Building Services',
     group: 'Grow',
-    summary: 'Relevant opportunities that support a credible search presence.',
+    summary:
+      'SEO link building services focused on relevant opportunities that support a credible search presence.',
     problem:
       'More links do not automatically mean a more credible presence. Off-page work needs a clear audience, relevant opportunities and a shared understanding of quality.',
     intro:
@@ -176,3 +179,96 @@ export const insightTopics = [
   'Local SEO',
   'Organic growth',
 ]
+
+export const serviceFaqs: Record<
+  string,
+  { question: string; answer: string }[]
+> = {
+  'saas-development': [
+    {
+      question: 'What do your SaaS development services include?',
+      answer:
+        'SaaS development services with Zain Saleem cover defining the core user journey and first release, AI-assisted development of the core workflows, API and third-party integrations, and planning for testing, administration and maintenance.',
+    },
+    {
+      question: 'Who provides these SaaS development services?',
+      answer:
+        'Zain Saleem, Head of SaaS at a UK-based software product company, with a background spanning SaaS development, AI automation and SEO strategy. His experience includes 50+ AI-assisted software projects, from prototypes and internal tools to launched SaaS products.',
+    },
+    {
+      question: 'How does a SaaS development project start?',
+      answer:
+        'It starts with the problem, audience and constraints. From there we agree the core workflow, build in reviewable stages, and test the product with real scenarios before release.',
+    },
+  ],
+  'ai-automation': [
+    {
+      question: 'What does an AI automation consultant do?',
+      answer:
+        'An AI automation consultant maps your existing process, identifies the repetitive tasks and handoffs worth automating, designs workflows around the right tools and integrations with human checks where judgement matters, then builds, tests and documents them.',
+    },
+    {
+      question: 'Who is Zain Saleem as an AI automation consultant?',
+      answer:
+        'Zain Saleem is Head of SaaS at a UK-based software product company, working across AI automation, SaaS development and SEO strategy. He builds practical automations and connected workflows shaped around how teams actually work.',
+    },
+    {
+      question: 'What should not be automated?',
+      answer:
+        'Decisions that need human judgement, sensitive approvals and exceptions should stay with people. A good automation reduces friction without creating a new problem to maintain, and documents what happens when something fails.',
+    },
+  ],
+  'custom-software': [
+    {
+      question: 'What custom business software can you build?',
+      answer:
+        'Internal tools and business applications that bring disconnected steps into one understandable workflow, developed with AI-assisted workflows and integrated with existing tools through suitable APIs.',
+    },
+    {
+      question: 'How does a custom software project start?',
+      answer:
+        'By mapping how the work happens today, including the exceptions, then building a small useful solution before adding complexity.',
+    },
+  ],
+  'technical-seo': [
+    {
+      question: 'What do your technical SEO services include?',
+      answer:
+        'Technical SEO audits and implementation support: crawling, indexing, canonical URLs, sitemaps, page structure, internal linking, structured data, performance and mobile usability, prioritised by impact and effort.',
+    },
+    {
+      question: 'Can you guarantee search rankings?',
+      answer:
+        'No. Search rankings cannot be guaranteed. Recommendations depend on the website, evidence, competition and business goals, and changes are verified against the original findings.',
+    },
+  ],
+  'local-seo': [
+    {
+      question: 'What do your local SEO services include?',
+      answer:
+        'Review of Google Business Profile information and local search presence, service and location page content, and consistency of business listings, planned around the services and areas you actually cover.',
+    },
+    {
+      question: 'Do you create location pages for areas we do not serve?',
+      answer:
+        'No. There are no fabricated locations, customer reviews or guaranteed map positions. Location content should help people, not multiply empty pages.',
+    },
+  ],
+  'link-building': [
+    {
+      question: 'What do your SEO link building services include?',
+      answer:
+        'SEO link building services with Zain Saleem include a review of your existing backlink profile, research into publications and websites connected to your audience, planning useful content and outreach opportunities, and documenting placements and their relevance over time.',
+    },
+    {
+      question: 'What experience does Zain Saleem have in link building?',
+      answer:
+        'Zain Saleem grew from off-page SEO intern to Head of Off-Page SEO in client-facing delivery, managing 15+ concurrent campaigns, and later coordinated local SEO work across 20+ clients. Relevance and quality criteria are agreed before outreach begins.',
+    },
+    {
+      question: 'Do you guarantee rankings from link building?',
+      answer:
+        'No. There are no guaranteed rankings, fabricated authority metrics, or claims of relationships that have not been established. Opportunities are reviewed for relevance and transparency.',
+    },
+  ],
+}

@@ -21,19 +21,19 @@ export const seoPages = {
     index: true,
   },
   '/services/saas-development/': {
-    title: 'SaaS Product Development Services | Zain Saleem',
+    title: 'SaaS Development Services | Zain Saleem',
     description:
       'Shape and build a useful SaaS product with Zain Saleem. AI-assisted development, practical user workflows, integrations and testing around real business needs.',
-    label: 'SaaS Product Development',
-    intent: 'SaaS product development services',
+    label: 'SaaS Development Services',
+    intent: 'SaaS development services',
     index: true,
   },
   '/services/ai-automation/': {
-    title: 'AI Automation & Workflow Development | Zain Saleem',
+    title: 'AI Automation Consultant | Zain Saleem',
     description:
-      'Connect tools and reduce repetitive work with Zain Saleem. Practical AI automation, workflow integrations, human checks and testing for real business processes.',
-    label: 'AI Automation & Workflows',
-    intent: 'AI automation and workflow development services',
+      'Work with Zain Saleem, an AI automation consultant connecting tools and reducing repetitive work. Practical workflow integrations, human checks and testing for real business processes.',
+    label: 'AI Automation Consultant',
+    intent: 'AI automation consultant',
     index: true,
   },
   '/services/custom-software/': {
@@ -61,11 +61,11 @@ export const seoPages = {
     index: true,
   },
   '/services/link-building/': {
-    title: 'Link Building & Off-Page SEO Services | Zain Saleem',
+    title: 'SEO Link Building Services | Zain Saleem',
     description:
-      'Plan relevant link building and off-page SEO with Zain Saleem. Backlink review, publication research, transparent outreach and clear quality criteria.',
-    label: 'Link Building & Off-Page SEO',
-    intent: 'Link building and off-page SEO services',
+      'SEO link building services with Zain Saleem: backlink review, relevant publication research, transparent outreach and clear quality criteria for off-page SEO.',
+    label: 'SEO Link Building Services',
+    intent: 'SEO link building services',
     index: true,
   },
   '/about/': {
@@ -151,5 +151,5 @@ export const emptySitemap =
 /** @param {boolean} production */
 export function crawlerPolicy(production) {
   if (!production) return 'User-agent: *\nDisallow: /\n'
-  return `# Search discovery is allowed. Training controls are separate.\nUser-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`
+  return `# Search discovery is allowed. Training controls are separate.\nUser-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`
 }
