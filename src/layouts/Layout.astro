@@ -33,6 +33,7 @@ const robots = indexable
     ? 'noindex, follow'
     : 'noindex, nofollow'
 const schema = structuredData(Astro.url.pathname, title, description)
+const isProfilePage = Astro.url.pathname === '/about/'
 ---
 
 <!doctype html>
@@ -53,7 +54,17 @@ const schema = structuredData(Astro.url.pathname, title, description)
     />
     <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={isProfilePage ? 'profile' : 'website'} />
+    {isProfilePage && (
+      <>
+        <meta property="profile:first_name" content="Zain" />
+        <meta property="profile:last_name" content="Saleem" />
+        <meta property="profile:username" content="zainsaleemofficial" />
+      </>
+    )}
+    {site.socials.map((social) => (
+      <link rel="me" href={social.url} />
+    ))}
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
