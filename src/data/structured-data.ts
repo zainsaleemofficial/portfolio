@@ -1,4 +1,4 @@
-import { site, services } from './site'
+import { serviceFaqs, site, services } from './site'
 import { brandIdentity } from './brand'
 import { seoPages } from './seo.mjs'
 
@@ -82,7 +82,20 @@ export function structuredData(
       serviceType: service.title,
       description: service.intro,
       provider: { '@id': personId },
+      areaServed: 'Worldwide',
+      availableLanguage: 'en',
       mainEntityOfPage: { '@id': pageId },
+    })
+  if (service && serviceFaqs[service.slug]?.length)
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${canonical}#faq`,
+      url: canonical,
+      mainEntity: serviceFaqs[service.slug].map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+      })),
     })
   if (path === '/services/')
     graph.push({

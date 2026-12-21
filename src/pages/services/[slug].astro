@@ -7,7 +7,7 @@ import EditorialIntro from '../../components/editorial/EditorialIntro.astro'
 import EditorialSection from '../../components/editorial/EditorialSection.astro'
 import NarrativePanel from '../../components/editorial/NarrativePanel.astro'
 import ReadingNav from '../../components/editorial/ReadingNav.astro'
-import { services, site } from '../../data/site'
+import { serviceFaqs, services, site } from '../../data/site'
 export function getStaticPaths() {
   return services.map((service) => ({
     params: { slug: service.slug },
@@ -15,6 +15,7 @@ export function getStaticPaths() {
   }))
 }
 const { service } = Astro.props
+const faqs = serviceFaqs[service.slug] ?? []
 const email = `mailto:${site.email}?subject=${encodeURIComponent(`Inquiry — ${service.title}`)}`
 ---
 
@@ -41,6 +42,7 @@ const email = `mailto:${site.email}?subject=${encodeURIComponent(`Inquiry — ${
           { id: 'starting-point', label: 'The problem' },
           { id: 'scope', label: 'The work' },
           { id: 'approach', label: 'How we start' },
+          { id: 'faq', label: 'Questions' },
         ]}
       />
     </EditorialIntro>
@@ -105,6 +107,24 @@ const email = `mailto:${site.email}?subject=${encodeURIComponent(`Inquiry — ${
           </p>
           <p slot="caption">{service.note}</p>
         </NarrativePanel>
+      </div>
+    </EditorialSection>
+    <EditorialSection id="faq" labelledBy="service-faq-title">
+      <div class="ed-split">
+        <div>
+          <p class="eyebrow">04 / Questions</p>
+          <h2 id="service-faq-title">
+            {service.title} — frequently asked questions
+          </h2>
+        </div>
+        <div class="ed-prose">
+          {faqs.map((faq) => (
+            <>
+              <h3>{faq.question}</h3>
+              <p>{faq.answer}</p>
+            </>
+          ))}
+        </div>
       </div>
     </EditorialSection>
     <Consultation serviceTitle={service.title} />
